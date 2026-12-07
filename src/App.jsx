@@ -50,6 +50,19 @@ const COMPETENCIES = [
 
 const EXPERIENCE = [
   {
+    role: 'React Developer',
+    company: 'Lyfads',
+    location: 'Madiwala, Bengaluru',
+    period: 'Sep 2026 – Present',
+    current: true,
+    highlights: [
+      'Build and maintain responsive user interfaces using React, JavaScript, HTML, and CSS.',
+      'Develop reusable components and integrate front-end features with backend APIs to deliver complete, working features.',
+      'Collaborate with the team on debugging, code reviews, and version-controlled feature delivery.'
+    ],
+    tags: ['React', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'REST APIs', 'Git']
+  },
+  {
     role: 'Full Stack Developer',
     company: 'Cervezy Innovations Pvt Ltd (Hire Kerala)',
     location: 'Kerala, India',
@@ -316,7 +329,7 @@ export default function App() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
             </span>
-            <span>Full Stack Developer · Bengaluru, India</span>
+            <span>React Developer @ Lyfads · Bengaluru, India</span>
           </div>
 
           <h1 className="mt-6 text-4xl font-semibold tracking-tight text-white sm:text-5xl md:text-6xl">
@@ -375,9 +388,9 @@ export default function App() {
           {/* Bento Highlight Strip */}
           <div className="mt-14 grid grid-cols-2 gap-3 sm:grid-cols-4">
             <div className="rounded-xl border border-zinc-800/90 bg-zinc-900/40 p-4">
-              <div className="font-mono text-xs text-zinc-500">LATEST ROLE</div>
-              <div className="mt-1.5 text-sm font-medium text-zinc-100">Full Stack Developer</div>
-              <div className="mt-0.5 text-xs text-zinc-400">Cervezy Innovations</div>
+              <div className="font-mono text-xs text-zinc-500">CURRENT ROLE</div>
+              <div className="mt-1.5 text-sm font-medium text-zinc-100">React Developer</div>
+              <div className="mt-0.5 text-xs text-zinc-400">Lyfads, Bengaluru</div>
             </div>
             <div className="rounded-xl border border-zinc-800/90 bg-zinc-900/40 p-4">
               <div className="font-mono text-xs text-zinc-500">CORE STACK</div>
