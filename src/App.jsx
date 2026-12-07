@@ -78,14 +78,14 @@ const EDUCATION = [
 ];
 
 const CERTIFICATIONS = [
-  { title: 'Data Science Certification', issuer: 'ExcelR · Bangalore', period: 'AUG 2024 — FEB 2025', image: '/images/certificate-excelr.jpg' },
-  { title: 'Cyber Security & Ethical Hacking', issuer: 'Techbyheart', period: 'SEP 2023', image: '/images/certificate-cybersecurity.jpg' }
+  { title: 'Data Science Certification', issuer: 'ExcelR · Bangalore', period: 'AUG 2024 — FEB 2025', image: '/Screenshot%202026-12-07%20155158.png' },
+  { title: 'Cyber Security & Ethical Hacking', issuer: 'Techbyheart', period: 'SEP 2023', image: '/Screenshot%202026-12-07%20155239.png' }
 ];
 
 function Photo({ src, alt, className = '', label = 'ADD YOUR PHOTO' }) {
   return (
     <div className={'photo-frame ' + className}>
-      <div className="photo-placeholder"><span>{label}</span><small>Place image in public/images</small></div>
+      <div className="photo-placeholder"><span>{label}</span><small>Image from public folder</small></div>
       <img src={src} alt={alt} onError={(event) => { event.currentTarget.style.display = 'none'; }} />
     </div>
   );
@@ -130,7 +130,7 @@ export default function App() {
           </div>
           <div className="hero-portrait">
             <div className="portrait-red left"></div>
-            <Photo src="/images/portrait-hero.jpg" alt="Ahammed Yaseen portrait" className="hero-photo" label="YOUR PORTRAIT" />
+            <Photo src="/photo_2_2026-12-07_15-51-27.jpg" alt="Ahammed Yaseen portrait" className="hero-photo" label="YOUR PORTRAIT" />
             <div className="portrait-red right"></div>
           </div>
           <div className="hero-bottom">
@@ -142,7 +142,7 @@ export default function App() {
 
         <section className="about-section section-pad" id="about">
           <div className="about-photo-column">
-            <Photo src="/images/portrait-about.jpg" alt="Ahammed Yaseen" className="about-photo" label="ABOUT PHOTO" />
+            <Photo src="/photo_5_2026-12-07_15-51-27.jpg" alt="Ahammed Yaseen" className="about-photo" label="ABOUT PHOTO" />
             <span className="photo-caption">AHAMMED YASEEN N · BENGALURU, INDIA</span>
           </div>
           <div className="about-copy">
@@ -177,7 +177,7 @@ export default function App() {
               </div>
             ))}
           </div>
-          <Photo src="/images/portrait-skills.jpg" alt="Portrait detail" className="skills-photo" label="OPTIONAL PHOTO" />
+          <Photo src="/photo_1_2026-12-07_15-51-27.jpg" alt="Portrait detail" className="skills-photo" label="OPTIONAL PHOTO" />
         </section>
 
         <section className="experience-section section-pad" id="experience">
@@ -252,7 +252,7 @@ export default function App() {
               <span>LANGUAGES / MALAYALAM · ENGLISH</span>
             </div>
           </div>
-          <Photo src="/images/portrait-contact.jpg" alt="Ahammed Yaseen" className="contact-photo" label="CONTACT PHOTO" />
+          <Photo src="/photo_4_2026-12-07_15-51-27.jpg" alt="Ahammed Yaseen" className="contact-photo" label="CONTACT PHOTO" />
         </section>
       </main>
 
