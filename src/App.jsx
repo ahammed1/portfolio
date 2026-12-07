@@ -85,10 +85,10 @@ const EDUCATION = [
 ];
 
 const CERTIFICATIONS = [
-  { title: 'Data Science Internship', issuer: 'PiVariant', period: 'OCT 2024 — JAN 2025', image: '/Screenshot%202026-12-07%20155158.png' },
-  { title: 'Data Science Certification', issuer: 'ExcelR · Bangalore', period: 'DEC 2024', image: '/Screenshot%202026-12-07%20155239.png' },
   { title: 'Bachelor of Technology', issuer: 'APJ Abdul Kalam Technological University', period: 'SEP 2024', image: '/photo_2026-12-07_19-01-59.jpg' },
-  { title: 'Full Stack Developer Experience', issuer: 'Cervezy Innovations Pvt Ltd · Hire Kerala', period: 'JUN 2025 — AUG 2026', image: '/photo_2026-12-07_15-53-15.jpg' }
+  { title: 'Full Stack Developer Experience', issuer: 'Cervezy Innovations Pvt Ltd · Hire Kerala', period: 'JUN 2025 — AUG 2026', image: '/photo_2026-12-07_15-53-15.jpg' },
+  { title: 'Data Science Certification', issuer: 'ExcelR · Bangalore', period: 'DEC 2024', image: '/Screenshot%202026-12-07%20155239.png' },
+  { title: 'Data Science Internship', issuer: 'PiVariant', period: 'OCT 2024 — JAN 2025', image: '/Screenshot%202026-12-07%20155158.png' }
 ];
 
 function Photo({ src, alt, className = '', label = 'ADD YOUR PHOTO' }) {
