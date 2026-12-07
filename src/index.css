@@ -12,7 +12,7 @@ a{color:inherit;text-decoration:none}
 button{font:inherit}
 .portfolio{overflow:hidden;background:#050505;color:#f1efed}
 .site-header{height:82px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #242020;position:relative;z-index:5;background:#050505}
-.wordmark{font-family:'Playfair Display',serif;font-size:27px;letter-spacing:-2px}.wordmark span,.red-dot{color:#c40020}
+.wordmark{font-family:'Playfair Display',serif;font-size:21px;letter-spacing:-.4px;white-space:nowrap}.wordmark span,.red-dot{color:#c40020}
 .main-nav{display:flex;gap:34px;margin-left:auto;margin-right:48px}
 .main-nav a,.header-contact,.eyebrow,.hero-kicker,.hero-subtitle,.red-meta,.photo-caption,.section-number,.text-link,.all-work-link,.contact-meta,.site-footer,.hero-index{font-family:'DM Mono',monospace}
 .main-nav a{font-size:10px;color:#aaa;letter-spacing:1px;text-transform:uppercase;transition:color .2s}
@@ -56,7 +56,18 @@ h1 em,h2 em{font-style:normal;color:#c40020}
 .skills-list{padding-top:34px;position:relative;z-index:1}
 .skill-row{padding:20px 0;border-bottom:1px solid #292323}
 .skill-row p{font-size:12px;line-height:1.7;color:#ddd;margin:10px 0 0;max-width:450px}
-.skills-photo{position:absolute;right:8vw;bottom:20px;width:190px;height:190px;border-radius:50%;opacity:.72}
+.resume-card{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;padding:28px 32px;border:1px solid #302b32;border-radius:20px;background:linear-gradient(120deg,#17151b,#0d0c10);transition:border-color .2s,transform .2s}
+.resume-card:hover{border-color:#6a303b;transform:translateY(-2px)}
+.resume-card-badge{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid #39343e;border-radius:999px;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1px;color:#e8e1e1}
+.resume-card-badge span{width:8px;height:8px;border-radius:50%;background:#c40020}
+.resume-card-copy{display:flex;flex-direction:column;gap:6px}
+.resume-card-copy strong{font-family:'Playfair Display',serif;font-size:26px;font-weight:400}
+.resume-card-copy small{font-size:11px;color:#aaa}
+.resume-card-action{display:inline-flex;align-items:center;gap:12px;padding:14px 18px;border-radius:999px;background:#f1efed;color:#111;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1px;white-space:nowrap}
+.location-map{grid-column:1/-1;width:100%;min-width:0;position:relative;display:block;aspect-ratio:16/9;min-height:240px;max-height:430px;overflow:hidden;border:1px solid #302b32;border-radius:26px;background:#171414}
+.location-map iframe{display:block;width:100%;height:100%;border:0}
+.location-map-label{position:absolute;left:18px;bottom:18px;display:inline-flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid #ffffff44;border-radius:999px;background:#090707cc;color:#f1efed;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1px;pointer-events:none}
+.location-map-link{position:absolute;right:18px;bottom:18px;display:inline-flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid #ffffff44;border-radius:999px;background:#090707cc;color:#f1efed;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1px}
 .section-heading{display:flex;align-items:flex-start;gap:30px;margin-bottom:48px}
 .section-number{font-size:9px;color:#777;padding-top:15px}
 .section-heading h2{margin:0}
@@ -92,19 +103,26 @@ h1 em,h2 em{font-style:normal;color:#c40020}
 .contact-links span{color:#777}
 .contact-meta{display:flex;flex-direction:column;gap:10px;margin-top:44px;font-size:8px;letter-spacing:1px;color:#777}
 .contact-photo{aspect-ratio:3/4;max-width:360px;width:100%;justify-self:end}
-.site-footer{min-height:75px;border-top:1px solid #292323;padding:20px 7vw;display:flex;justify-content:space-between;align-items:center;gap:15px;font-size:8px;letter-spacing:1px;color:#777}
-.site-footer a{color:#ddd}
+.site-footer{border-top:1px solid #292323;padding:30px 0 20px;font-size:8px;letter-spacing:1px;color:#777}
+.footer-connect{width:min(86vw,1200px);margin:0 auto 28px;padding:30px 34px;border-radius:26px;background:transparent;color:#f1efed;display:flex;flex-direction:column;align-items:center;gap:26px}
+.footer-email{display:inline-flex;align-items:center;gap:18px;color:#e8e1e1;font-size:clamp(15px,2.4vw,25px);letter-spacing:0}
+.footer-socials{display:flex;align-items:center;justify-content:center;gap:24px}
+.footer-socials a{width:72px;height:72px;border:1px solid #393333;border-radius:18px;background:#141111;color:#fff;display:grid;place-items:center;transition:transform .2s,background .2s}
+.footer-socials a:hover{transform:translateY(-3px);background:#c40020}
+.site-footer-bottom{padding:0 7vw;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.site-footer-bottom a{color:#ddd}
 @media(max-width:800px){
  .site-header{height:70px;padding:0 6vw}.menu-toggle{display:flex;flex-direction:column;gap:6px;border:0;background:none;padding:10px;margin-left:auto}.menu-toggle span{display:block;width:23px;height:1px;background:#eee}
  .main-nav{display:none;position:absolute;top:69px;left:0;right:0;margin:0;padding:25px 7vw;background:#090707;border-bottom:1px solid #332727;flex-direction:column;gap:22px}.main-nav.is-open{display:flex}.header-contact{margin-left:16px;font-size:8px}
  .hero{min-height:calc(100svh - 70px);padding:35px 6vw 25px}.hero h1{font-size:clamp(48px,12vw,90px);letter-spacing:-3px}.hero-portrait{height:38vw;min-height:190px;grid-template-columns:1fr minmax(120px,42%) 1fr}.hero-bottom{align-items:flex-start;flex-direction:column;gap:18px}.hero-index{right:6vw}
- .section-pad{padding:85px 7vw}.about-section{grid-template-columns:1fr;gap:40px}.about-photo-column{max-width:520px}.about-photo{aspect-ratio:5/4}.skills-section{grid-template-columns:1fr;gap:10px;min-height:unset}.skills-list{padding-top:0;padding-bottom:120px}.skills-photo{width:125px;height:125px;right:8vw;bottom:12px}
+ .section-pad{padding:85px 7vw}.about-section{grid-template-columns:1fr;gap:40px}.about-photo-column{max-width:520px}.about-photo{aspect-ratio:5/4}.skills-section{grid-template-columns:1fr;gap:10px;min-height:unset}.skills-list{padding-top:0;padding-bottom:120px}.resume-card{gap:16px;padding:22px}
  .certificate-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(170px,1fr);overflow-x:auto;padding-bottom:12px}
  .experience-row{grid-template-columns:1fr;gap:14px;padding:27px 0}.experience-content h3{font-size:24px}.section-heading{gap:16px;margin-bottom:35px}.section-heading h2,.about-copy h2,.skills-heading h2,.contact-copy h2{font-size:clamp(36px,9vw,58px)}
- .contact-section{grid-template-columns:1fr;gap:45px}.contact-photo{justify-self:start;width:min(75%,340px)}.site-footer{padding:20px 7vw;flex-wrap:wrap}
+ .contact-section{grid-template-columns:1fr;gap:45px}.contact-photo{justify-self:start;width:min(75%,340px)}.footer-connect{padding:26px 20px}.footer-socials{gap:16px}.footer-socials a{width:60px;height:60px;border-radius:15px}.site-footer-bottom{padding:0 7vw;flex-wrap:wrap}
 }
 @media(max-width:480px){
  .header-contact{font-size:0;gap:0}.header-contact svg{width:19px;height:19px}.hero-title-wrap{margin:42px 0 25px}.hero-subtitle{font-size:7px;letter-spacing:1px}.hero-portrait{min-height:180px;grid-template-columns:1fr 45% 1fr}.hero-bottom p{font-size:11px}
+ .location-map{min-height:260px}.location-map-label{left:10px;top:10px;bottom:auto;font-size:7px;padding:8px}.location-map-link{right:10px;bottom:10px;font-size:8px;padding:9px}
  .project-row{grid-template-columns:38px 1fr 30px;gap:10px;padding:23px 0}.project-number{font-size:20px}.project-main h3{font-size:20px}.project-main p{font-size:10px}.project-link{width:30px;height:30px}
- .certificate-grid{grid-auto-columns:minmax(155px,1fr);gap:16px}.education-score{position:static;display:block;margin-top:8px}.site-footer{font-size:7px}
+ .certificate-grid{grid-auto-columns:minmax(155px,1fr);gap:16px}.resume-card{grid-template-columns:1fr;gap:18px}.resume-card-copy strong{font-size:23px}.resume-card-action{justify-self:start}.education-score{position:static;display:block;margin-top:8px}.site-footer{font-size:7px}
 }

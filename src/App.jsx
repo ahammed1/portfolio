@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowUpRight, Github, Linkedin, Mail, Phone, MapPin, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, Github, Linkedin, Instagram, Mail, Phone, MapPin, ExternalLink, Download } from 'lucide-react';
 
 const PROFILE = {
   name: 'Ahammed Yaseen N',
@@ -8,7 +8,7 @@ const PROFILE = {
   email: 'yaseenahammed10@gmail.com',
   phone: '+91 9747637652',
   github: 'https://github.com/ahammed1',
-  linkedin: ''
+  linkedin: 'https://www.linkedin.com/in/yaseen-ahammed-532957318'
 };
 
 const SKILLS = [
@@ -68,6 +68,13 @@ const PROJECTS = [
     category: 'BLOCKCHAIN · SMART CONTRACTS · MACHINE LEARNING',
     description: 'A product authenticity solution combining blockchain-based provenance verification with image-based logo detection.',
     repo: ''
+  },
+  {
+    number: '05',
+    title: 'Bankruptcy Prediction',
+    category: 'DATA SCIENCE · MACHINE LEARNING · NOV 2024',
+    description: 'Built a model to predict corporate bankruptcy risk from financial ratios and historical data. Applied outlier detection, missing-value imputation and normalization, then visualized risk factors with Matplotlib, Seaborn and Power BI.',
+    repo: ''
   }
 ];
 
@@ -109,7 +116,7 @@ export default function App() {
   return (
     <div className="portfolio">
       <header className="site-header">
-        <a className="wordmark" href="#top" onClick={closeMenu}>AY<span>.</span></a>
+        <a className="wordmark" href="#top" onClick={closeMenu}>Ahammed Yaseen N<span>.</span></a>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
           <span></span><span></span>
         </button>
@@ -127,7 +134,7 @@ export default function App() {
         <section className="hero">
           <div className="hero-kicker"><span></span> PORTFOLIO · 2026</div>
           <div className="hero-title-wrap">
-            <h1>FULL STACK<br /><em>DEVELOPER</em></h1>
+            <h1>SOFTWARE<br /><em>ENGINEER</em></h1>
             <p className="hero-subtitle">REACT · PYTHON · DJANGO · DATA SCIENCE</p>
           </div>
           <div className="hero-portrait">
@@ -179,7 +186,24 @@ export default function App() {
               </div>
             ))}
           </div>
-          <Photo src="/photo_1_2026-12-07_15-51-27.jpg" alt="Portrait detail" className="skills-photo" label="OPTIONAL PHOTO" />
+          <a className="resume-card" href="/Yaseen_resume_updated.pdf" download="Ahammed-Yaseen-N-CV.pdf">
+            <span className="resume-card-badge"><span></span> CV · PDF</span>
+            <span className="resume-card-copy">
+              <strong>Download my CV</strong>
+              <small>Ahammed Yaseen N · Software Engineer</small>
+            </span>
+            <span className="resume-card-action">GET PDF <Download size={20} /></span>
+          </a>
+          <div className="location-map">
+            <iframe
+              title="Map of Kayamkulam, Kerala, India"
+              src="https://maps.google.com/maps?q=Kayamkulam%2C%20Alappuzha%2C%20Kerala%2C%20India&z=13&output=embed"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+            <span className="location-map-label"><MapPin size={14} /> KAYAMKULAM, KERALA, INDIA</span>
+            <a className="location-map-link" href="https://www.google.com/maps/search/?api=1&query=Kayamkulam%2C%20Alappuzha%2C%20Kerala%2C%20India" target="_blank" rel="noreferrer">OPEN IN MAPS <ExternalLink size={14} /></a>
+          </div>
         </section>
 
         <section className="experience-section section-pad" id="experience">
@@ -247,7 +271,7 @@ export default function App() {
               <a href={'mailto:' + PROFILE.email}>{PROFILE.email} <ArrowUpRight size={14} /></a>
               <a href={'tel:' + PROFILE.phone.replace(/\s+/g, '')}>{PROFILE.phone} <ArrowUpRight size={14} /></a>
               <a href={PROFILE.github} target="_blank" rel="noreferrer">GitHub / ahammed1 <ArrowUpRight size={14} /></a>
-              <span>LINKEDIN / ADD YOUR PROFILE URL</span>
+              <a href={PROFILE.linkedin} target="_blank" rel="noreferrer">LinkedIn / Yaseen Ahammed <ArrowUpRight size={14} /></a>
             </div>
             <div className="contact-meta">
               <span>{PROFILE.location.toUpperCase()}</span>
@@ -259,9 +283,20 @@ export default function App() {
       </main>
 
       <footer className="site-footer">
-        <span>© 2026 AHAMMED YASEEN N</span>
-        <span>BUILT WITH CURIOSITY <span className="red-dot">·</span></span>
-        <a href="#top">BACK TO TOP ↑</a>
+        <div className="footer-connect">
+          <a className="footer-email" href={'mailto:' + PROFILE.email}><Mail size={24} />{PROFILE.email}</a>
+          <div className="footer-socials">
+            <a href={PROFILE.github} target="_blank" rel="noreferrer" aria-label="GitHub profile"><Github size={23} /></a>
+            <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn profile"><Linkedin size={23} /></a>
+            <a href="https://www.instagram.com/yaseen_ahmmd/" target="_blank" rel="noreferrer" aria-label="Instagram profile"><Instagram size={23} /></a>
+            <a href={'tel:' + PROFILE.phone.replace(/\s+/g, '')} aria-label="Call Ahammed"><Phone size={22} /></a>
+          </div>
+        </div>
+        <div className="site-footer-bottom">
+          <span>© 2026 AHAMMED YASEEN N</span>
+          <span>BUILT WITH CURIOSITY <span className="red-dot">·</span></span>
+          <a href="#top">BACK TO TOP ↑</a>
+        </div>
       </footer>
     </div>
   );
